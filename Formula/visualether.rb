@@ -1,10 +1,10 @@
 class Visualether < Formula
   desc "Generate sequence diagrams from Wireshark PCAP files"
   homepage "https://www.eventhelix.com/visualether"
-  url "https://downloads.eventhelix.com/visualether/9.1.6/visualether-9.1.6-macos-arm64.tar.gz"
-  version "9.1.6"
-  sha256 "5b1bf7864908fec84483ce52e6c77f2e6b07a410cc45aede8df2f96acd4f8873"
-  license :cannot_represent # proprietary — EventHelix.com Inc.
+  url "https://downloads.eventhelix.com/visualether/9.1.4/visualether-9.1.4-macos-arm64.tar.gz"
+  version "9.1.4"
+  sha256 "5815dbd1ce520bc3ce523a344bbf5e1805ab8d8db272578cccc5aeeeb5cb6317"
+  license :cannot_represent # proprietary â€” EventHelix.com Inc.
 
   # arm64-only: Intel Macs are not supported. Gives a clear message instead of
   # a broken install.
