@@ -15,7 +15,6 @@ class Visualether < Formula
   def install
     bin.install "visualether"
     pkgshare.install "samples", "documents"
-    doc.install "README.md"
   end
 
   def caveats
